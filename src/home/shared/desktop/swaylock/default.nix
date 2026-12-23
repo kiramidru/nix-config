@@ -5,7 +5,7 @@ let
 in
 {
   programs.swaylock = {
-    enable = true;
+    enable = false;
     settings = {
       ignore-empty-password = true;
       show-failed-attempts = true;
@@ -14,7 +14,7 @@ in
   };
 
   services.swayidle = {
-    enable = true;
+    enable = false;
     timeouts = [
       {
         timeout = 300;

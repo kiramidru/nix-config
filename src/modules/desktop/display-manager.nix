@@ -1,27 +1,14 @@
-{ lib, pkgs, ... }:
+{ pkgs, ... }:
 {
-  xdg.portal = {
+  xdg.portal.enable = true;
+
+  programs.hyprland = {
     enable = true;
-    wlr.enable = true;
-    config.common.default = "*";
+    withUWSM = true; # recommended for most users
+    xwayland.enable = true; # Xwayland can be disabled.
   };
 
-  programs.sway = {
-    enable = true;
-    package = lib.mkForce null;
-  };
-
-  programs.uwsm = {
-    enable = true;
-    waylandCompositors = {
-      sway = {
-        prettyName = "SwayFX";
-        comment = "SwayFX managed by UWSM";
-        binPath = "${pkgs.swayfx}/bin/sway";
-        extraArgs = [ "--unsupported-gpu" ];
-      };
-    };
-  };
+  programs.uwsm.enable = true;
 
   security.pam.services = {
     greetd.enableGnomeKeyring = true;
@@ -32,7 +19,7 @@
     enable = true;
     settings = {
       default_session = {
-        command = "${pkgs.tuigreet}/bin/tuigreet --time --asterisks --cmd 'uwsm start sway-uwsm.desktop'";
+        command = "${pkgs.tuigreet}/bin/tuigreet --time --asterisks";
         user = "greeter";
       };
     };

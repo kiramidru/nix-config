@@ -2,10 +2,7 @@
 {
   home.packages = with pkgs; [
     vlc
-    telegram-desktop
+    obs-studio
     qbittorrent
-    discord
-    slack
-    zoom-us
   ];
 }

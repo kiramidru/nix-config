@@ -14,5 +14,6 @@
 
     fastfetch
     ripgrep
+    azure-cli
   ];
 }

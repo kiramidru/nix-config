@@ -14,11 +14,11 @@ _: {
 
       modules-left = [
         "clock"
-        "sway/workspaces"
+        "hyprland/workspaces"
         "tray"
       ];
 
-      modules-center = [ "sway/window" ];
+      modules-center = [ "hyprland/window" ];
 
       modules-right = [
         "custom/swaync"
@@ -34,21 +34,21 @@ _: {
         tooltip = false;
       };
 
-      "sway/workspaces" = {
-        disable-scroll = true;
+      "hyprland/workspaces" = {
+        enable-bar-scroll = false;
         all-outputs = true;
         format = "{icon}";
         format-icons = {
-          "1" = "一";
-          "2" = "二";
-          "3" = "三";
-          "4" = "四";
-          "5" = "五";
-          "6" = "六";
-          "7" = "七";
-          "8" = "八";
-          "9" = "九";
-          "10" = "十";
+          "1" = "፩";
+          "2" = "፪";
+          "3" = "፫";
+          "4" = "፬";
+          "5" = "፭";
+          "6" = "፮";
+          "7" = "፯";
+          "8" = "፰";
+          "9" = "፱";
+          "10" = "፲";
         };
 
         persistent-workspaces = {
@@ -66,13 +66,10 @@ _: {
         show-passive-items = true;
       };
 
-      "sway/window" = {
+      "hyprland/window" = {
         format = "{title}";
         max-length = 60;
         separate-outputs = true;
-        all-outputs = false;
-        offscreen-css = true;
-        offscreen-css-text = "bold";
         tooltip = false;
       };
 
@@ -135,10 +132,6 @@ _: {
           ];
         };
         interval = 1;
-        tooltip-format = "{ifname}: {ipaddr}\n↓ {bandwidthDownBytes}\n↑ {bandwidthUpBytes}";
-        tooltip-format-wifi = "Wi-Fi: {essid} ({signalStrength}%)\n{ifname}: {ipaddr}\n↓ {bandwidthDownBytes}\n↑ {bandwidthUpBytes}";
-        tooltip-format-ethernet = "Ethernet: {ifname}\n{ipaddr}/{cidr}\n↓ {bandwidthDownBytes}\n↑ {bandwidthUpBytes}";
-        tooltip-format-disconnected = "Disconnected";
         on-click = "setsid foot --title 'Impala' impala";
       };
 

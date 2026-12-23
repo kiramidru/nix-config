@@ -1,15 +1,15 @@
 { src, ... }:
 {
   imports = [
-    src.hosts.monolith.hardware
-    src.hosts.monolith.home
-    src.hosts.monolith.disko-config
+    src.hosts.vanguard.hardware
+    src.hosts.vanguard.home
+    src.hosts.vanguard.disko-config
   ]
   ++ src.lib.flatten src.modules;
 
   hostSpec = {
     username = "kira";
-    hostName = "monolith";
+    hostName = "vanguard";
     role = "laptop";
   };
 

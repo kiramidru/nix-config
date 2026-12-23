@@ -3,7 +3,6 @@
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
-
     systems.url = "github:nix-systems/default";
 
     # TODO: HANDLE MULTIHOST CONFIG
@@ -30,11 +29,9 @@
 
     stylix = {
       url = "github:nix-community/stylix";
-      inputs = {
-        nixpkgs.follows = "nixpkgs";
-        flake-parts.follows = "flake-parts";
-        systems.follows = "systems";
-      };
+      inputs.nixpkgs.follows = "nixpkgs";
+      inputs.flake-parts.follows = "flake-parts";
+      inputs.systems.follows = "systems";
     };
 
     pre-commit-hooks = {
@@ -68,6 +65,10 @@
       };
     };
 
+    dendrix = {
+      url = "github:vic/dendrix";
+    };
+
     warehouse-nix = {
       url = "github:kiramidru/warehouse-nix";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -78,11 +79,6 @@
       url = "github:kiramidru/gaming-nix";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.flake-parts.follows = "flake-parts";
-    };
-
-    antigravity-cli-nix = {
-      url = "github:nklmilojevic/antigravity-cli-nix";
-      inputs.nixpkgs.follows = "nixpkgs";
     };
 
     wallpapers = {
@@ -156,7 +152,10 @@
             };
         in
         {
-          nixosConfigurations = lib.genAttrs [ "monolith" ] mkHost;
+          nixosConfigurations = lib.genAttrs [
+            "vanguard"
+            "monad"
+          ] mkHost;
         };
     };
 }

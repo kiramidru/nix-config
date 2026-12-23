@@ -1,7 +1,8 @@
 { pkgs, ... }:
 {
   home.packages = with pkgs; [
-    thunderbird
     obsidian
+    onlyoffice-desktopeditors
+    alarm-clock-applet
   ];
 }

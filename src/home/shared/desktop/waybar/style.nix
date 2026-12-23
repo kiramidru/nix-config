@@ -38,12 +38,17 @@ in
       min-width: 32px;
     }
 
+    #workspaces button label {
+      font-size: 100%;
+      padding-top: 2px;
+    }
+
     #workspaces button:hover {
       background-color: ${color.base02};
       color: ${color.base0D};
     }
 
-    #workspaces button.focused {
+    #workspaces button.active {
       background-color: ${color.base05};
       color: ${color.base00};
       min-width: 56px;

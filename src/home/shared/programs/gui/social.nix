@@ -1,6 +1,8 @@
 { pkgs, ... }:
 {
   home.packages = with pkgs; [
-    bruno
+    discord
+    teams-for-linux
+    telegram-desktop
   ];
 }

@@ -16,9 +16,13 @@
         user = "kira";
         identityFile = osConfig.age.secrets.azure-monolith-vm-key.path;
       };
-
+      "worker-bee-vm" = {
+        hostname = "40.80.92.10";
+        user = "kira";
+        identityFile = osConfig.age.secrets.worker-bee-vm-key.path;
+      };
       "gaming-vm" = {
-        hostname = "68.221.160.49";
+        hostname = "158.158.55.77";
         user = "kira";
         identityFile = osConfig.age.secrets.gaming-vm-key.path;
       };

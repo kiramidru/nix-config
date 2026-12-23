@@ -5,7 +5,6 @@ _: {
       "/var/lib/nixos"
       "/var/lib/systemd/coredump"
       "/var/lib/iwd"
-      "/var/lib/tailscale"
       "/var/lib/bluetooth"
       "/var/lib/systemd/timers"
       "/var/lib/systemd/backlight"

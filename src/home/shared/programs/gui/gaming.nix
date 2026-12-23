@@ -1,9 +1,11 @@
 { inputs, pkgs, ... }:
 {
   home.packages = with inputs.gaming-nix.packages.${pkgs.stdenv.hostPlatform.system}; [
-    # crawl
+    blasphemous
+    broforce
+    crawl
     cuphead
     minecraft-launcher
-    # libreaim
+    project-zomboid
   ];
 }
